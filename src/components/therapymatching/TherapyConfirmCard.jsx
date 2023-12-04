@@ -4,7 +4,6 @@ import Button from "@mui/material/Button";
 import TherapistInfoModels from '../../models/TherapistInfoModels';
 import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
 // Define custom styles
 const useStyles = makeStyles({
     background: {
@@ -82,7 +81,6 @@ const TherapyConfirmCard = ({ handleSwipe, active, setBalance }) => {
         }
         var nextTherapist = (matchedTherapist + 1) % TherapistInfoModels.length;
         setLocal('next_therapist', nextTherapist);
-        console.log(TherapistInfoModels[matchedTherapist])
         return TherapistInfoModels[matchedTherapist];
     };
     const classes = useStyles();
